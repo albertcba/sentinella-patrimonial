@@ -63,15 +63,10 @@
   { "ticker": "XLP-CC96", "nom": "XLP Covered Call 96", "capa": "Options", "underlying": "XLP", "strike": 96, "expiry": "2027-01-15", "type": "CALL" },
   { "ticker": "XLV-BCS200/205", "nom": "XLV Bearish Call Spread 200/205", "capa": "Options", "underlying": "XLV", "strike": 200, "expiry": "2027-01-15", "type": "CALL" },
   { "ticker": "GLD-ROLLINGLONG315", "nom": "GLD Rolling Long Put Diagonal 315", "capa": "Options", "underlying": "GLD", "strike": 315, "expiry": "2027-06-17", "type": "LONGPUTSTRANGLE" },
-  { "ticker": "GLD-ROLLINGSHORT330", "nom": "GLD Rolling Short Put Diagonal 330", "capa": "Options", "underlying": "GLD", "strike": 330, "expiry": "2026-12-11", "type": "SHORTPUTSTRANGLE" },
   { "ticker": "URNM-BCS53/58", "nom": "URNM Bearish Call Spread 53/58", "capa": "Options", "underlying": "URNM", "strike": 53, "expiry": "2027-04-16", "type": "CALL" },
   { "ticker": "REMX-COVEREDCALL68", "nom": "REMX Covered Call 68", "capa": "Options", "underlying": "REMX", "strike": 68, "expiry": "2027-05-21", "type": "CALL" },
   { "ticker": "XLV-STRANGLE170/205", "nom": "XLV Strangle 170/205", "capa": "Options", "underlying": "XLV", "strike": 170, "expiry": "2027-01-15", "type": "LONGPUTSTRANGLE" },
   { "ticker": "XLV-STRANGLE170/205", "nom": "XLV Strangle 170/205", "capa": "Options", "underlying": "XLV", "strike": 205, "expiry": "2027-01-15", "type": "LONGCALLSTRANGLE" },
-  { "ticker": "XLV-CSP", "nom": "XLV Covered Secured Put 179", "capa": "Options", "underlying": "XLV", "strike": 179, "expiry": "2026-12-11", "type": "SHORTPUTSTRANGLE" },
-  { "ticker": "XLV-COVEREDCALL195", "nom": "XLV Covered Call 195", "capa": "Options", "underlying": "XLV", "strike": 195, "expiry": "2026-12-18", "type": "SHORTCALLSTRANGLE" },
   { "ticker": "DE-BCS740/760", "nom": "DE Bearish Call Spread 740/760", "capa": "Options", "underlying": "DE", "strike": 740, "expiry": "2027-01-15", "type": "CALL" },
-  { "ticker": "PM-BPS170/160", "nom": "DE BUll Put Spread 170/160", "capa": "Options", "underlying": "PM", "strike": 170, "expiry": "2027-01-15", "type": "PUT" },
-  { "ticker": "IWM-ROLLINGLONG265", "nom": "IWM Rolling Long Put Diagonal 265", "capa": "Options", "underlying": "IWM", "strike": 265, "expiry": "2027-03-17", "type": "LONGPUTSTRANGLE" },
-  { "ticker": "IWM-ROLLINGSHORT265", "nom": "IWM Rolling Short Put Diagonal 265", "capa": "Options", "underlying": "IWM", "strike": 265, "expiry": "2026-12-11", "type": "SHORTPUTSTRANGLE" }
+  { "ticker": "PM-BPS170/160", "nom": "DE BUll Put Spread 170/160", "capa": "Options", "underlying": "PM", "strike": 170, "expiry": "2027-01-15", "type": "PUT" }
 ]
