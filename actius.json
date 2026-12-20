@@ -15,7 +15,8 @@
   { "ticker": "ZGLD.SW", "nom": "21Shares Physical Gold (ZGLD)", "capa": "Macro Hard Assets" },
   { "ticker": "IBIT", "nom": "iShares Bitcoin Trust (IBIT)", "capa": "Macro Hard Assets" },
   { "ticker": "ABTC.SW", "nom": "21Shares Bitcoin ETP (ABTC.SW)", "capa": "Macro Hard Assets" },
-
+  { "ticker": "PIKA.SW", "nom": "VanEck Electrification and Power Infrastructure UCITS ETF (PIKA.SW)", "capa": "Macro Hard Assets" },
+  
   { "ticker": "COPX", "nom": "Global X Copper Miners", "capa": "Macro Hard Assets" },
   { "ticker": "NUCL.L", "nom": "iShares Nuclear Energy", "capa": "Macro Hard Assets" },
 
@@ -51,22 +52,25 @@
   { "ticker": "MSFT", "nom": "Microsoft Corporation (MSFT)", "capa": "Single Stock Sentinella" },
   { "ticker": "QCOM", "nom": "QUALCOMM Incorporated (QCOM)", "capa": "Single Stock Sentinella" },
   { "ticker": "NVT", "nom": "nVent Electric plc (NVT)", "capa": "Single Stock Sentinella" },
-  { "ticker": "GRID-SYNTHETIC170", "nom": "GRID Synthetic 170", "capa": "Options", "underlying": "GRID", "strike": 170, "expiry": "2026-12-18", "type": "PUT" },
+  
+  { "ticker": "GRID-CSP165", "nom": "GRID Bull Put Spread 165", "capa": "Options", "underlying": "GRID", "strike": 165, "expiry": "2027-06-17", "type": "PUT" },
   { "ticker": "WTRG-CSP40", "nom": "COPX Bull Put Spread 40", "capa": "Options", "underlying": "WTRG", "strike": 40, "expiry": "2026-12-18", "type": "PUT", "prima": 1.44 },
   { "ticker": "XLK-STRANGLE190/215", "nom": "XLK Strangle 190/215", "capa": "Options", "underlying": "XLK", "strike": 190, "expiry": "2027-03-19", "type": "LONGPUTSTRANGLE" },
   { "ticker": "XLK-STRANGLE190/215", "nom": "XLK Strangle 190/215", "capa": "Options", "underlying": "XLK", "strike": 215, "expiry": "2027-03-19", "type": "LONGCALLSTRANGLE" },  
-  { "ticker": "XLK-COVEREDCALL172.5", "nom": "XLK Covered Call 172.5", "capa": "Options", "underlying": "XLK", "strike": 172.5, "expiry": "2027-01-15", "type": "SHORTCALLSTRANGLE" },
+  { "ticker": "XLK-COVEREDCALL180", "nom": "XLK Covered Call 180", "capa": "Options", "underlying": "XLK", "strike": 180, "expiry": "2027-03-19", "type": "SHORTCALLSTRANGLE" },
   { "ticker": "COPX-CSP73", "nom": "COPX Bull Put Spread 73", "capa": "Options", "underlying": "COPX", "strike": 73, "expiry": "2027-04-16", "type": "PUT" },
   { "ticker": "QQQ-BSP630/595", "nom": "QQQ Bull Put Spread 630/595", "capa": "Options", "underlying": "QQQ", "strike": 630, "expiry": "2027-09-17", "type": "PUT" },
-  { "ticker": "XSP-BSP737/721", "nom": "XSP Bull Put Spread 737/721", "capa": "Options", "underlying": "^XSP", "strike": 737, "expiry": "2027-01-29", "type": "PUT" },
-  { "ticker": "XLP-BWB93/94/100", "nom": "XLP BWB 93/94/100", "capa": "Options", "underlying": "XLP", "strike": 94, "expiry": "2027-01-15", "type": "CALL" },
-  { "ticker": "XLP-CC96", "nom": "XLP Covered Call 96", "capa": "Options", "underlying": "XLP", "strike": 96, "expiry": "2027-01-15", "type": "CALL" },
+  { "ticker": "XSP-BSP700/680", "nom": "XSP Bull Put Spread 700/680", "capa": "Options", "underlying": "^XSP", "strike": 737, "expiry": "2027-06-17", "type": "PUT" },
   { "ticker": "XLV-BCS200/205", "nom": "XLV Bearish Call Spread 200/205", "capa": "Options", "underlying": "XLV", "strike": 200, "expiry": "2027-01-15", "type": "CALL" },
   { "ticker": "GLD-ROLLINGLONG315", "nom": "GLD Rolling Long Put Diagonal 315", "capa": "Options", "underlying": "GLD", "strike": 315, "expiry": "2027-06-17", "type": "LONGPUTSTRANGLE" },
   { "ticker": "URNM-BCS53/58", "nom": "URNM Bearish Call Spread 53/58", "capa": "Options", "underlying": "URNM", "strike": 53, "expiry": "2027-04-16", "type": "CALL" },
   { "ticker": "REMX-COVEREDCALL68", "nom": "REMX Covered Call 68", "capa": "Options", "underlying": "REMX", "strike": 68, "expiry": "2027-05-21", "type": "CALL" },
-  { "ticker": "XLV-STRANGLE170/205", "nom": "XLV Strangle 170/205", "capa": "Options", "underlying": "XLV", "strike": 170, "expiry": "2027-01-15", "type": "LONGPUTSTRANGLE" },
-  { "ticker": "XLV-STRANGLE170/205", "nom": "XLV Strangle 170/205", "capa": "Options", "underlying": "XLV", "strike": 205, "expiry": "2027-01-15", "type": "LONGCALLSTRANGLE" },
   { "ticker": "DE-BCS740/760", "nom": "DE Bearish Call Spread 740/760", "capa": "Options", "underlying": "DE", "strike": 740, "expiry": "2027-01-15", "type": "CALL" },
-  { "ticker": "PM-BPS170/160", "nom": "DE BUll Put Spread 170/160", "capa": "Options", "underlying": "PM", "strike": 170, "expiry": "2027-01-15", "type": "PUT" }
+  { "ticker": "PM-BPS170/160", "nom": "DE Bull Put Spread 170/160", "capa": "Options", "underlying": "PM", "strike": 170, "expiry": "2027-01-15", "type": "PUT" },
+  { "ticker": "BUG-CSP50", "nom": "BUG Bull Put Spread 50", "capa": "Options", "underlying": "BUG", "strike": 50, "expiry": "2027-01-15", "type": "PUT" },
+  { "ticker": "FIVE-BPS175/155", "nom": "FIVE Bull Put Spread 175/155", "capa": "Options", "underlying": "FIVE", "strike": 175, "expiry": "2027-01-15", "type": "PUT" },
+  { "ticker": "XSP-BSP695/691", "nom": "XSP Bull Put Spread 695/691", "capa": "Options", "underlying": "^XSP", "strike": 695, "expiry": "2026-12-31", "type": "PUT" },
+  { "ticker": "XLV-BPS170/165", "nom": "XLV Bull Put Spread 170/165", "capa": "Options", "underlying": "XLV", "strike": 170, "expiry": "2027-01-29", "type": "PUT" },
+  { "ticker": "GLD-ROLLINGSHORT325", "nom": "GLD Rolling Short Put Diagonal 325", "capa": "Options", "underlying": "GLD", "strike": 325, "expiry": "2026-12-24", "type": "SHORTPUTSTRANGLE" },
+  { "ticker": "SHOP-BCS190/210", "nom": "SHOP Bearish Call Spread 190/210", "capa": "Options", "underlying": "SHOP", "strike": 740, "expiry": "2027-01-29", "type": "CALL" }
 ]
