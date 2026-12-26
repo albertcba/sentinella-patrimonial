@@ -70,7 +70,6 @@
   { "ticker": "BUG-CSP50", "nom": "BUG Bull Put Spread 50", "capa": "Options", "underlying": "BUG", "strike": 50, "expiry": "2027-01-15", "type": "PUT" },
   { "ticker": "FIVE-BPS175/155", "nom": "FIVE Bull Put Spread 175/155", "capa": "Options", "underlying": "FIVE", "strike": 175, "expiry": "2027-01-15", "type": "PUT" },
   { "ticker": "XSP-BSP695/691", "nom": "XSP Bull Put Spread 695/691", "capa": "Options", "underlying": "^XSP", "strike": 695, "expiry": "2026-12-31", "type": "PUT" },
-  { "ticker": "XLV-BPS170/165", "nom": "XLV Bull Put Spread 170/165", "capa": "Options", "underlying": "XLV", "strike": 170, "expiry": "2027-01-29", "type": "PUT" },
   { "ticker": "GLD-ROLLINGSHORT325", "nom": "GLD Rolling Short Put Diagonal 325", "capa": "Options", "underlying": "GLD", "strike": 325, "expiry": "2026-12-24", "type": "SHORTPUTSTRANGLE" },
   { "ticker": "SHOP-BCS190/210", "nom": "SHOP Bearish Call Spread 190/210", "capa": "Options", "underlying": "SHOP", "strike": 740, "expiry": "2027-01-29", "type": "CALL" }
 ]
